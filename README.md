@@ -2,10 +2,10 @@
 
 **Autor / Author:** Rubyn Vedder
 
-Die kindgerechte Ausgabe von [„Die 36 Strategeme im Spiegel“](https://github.com/RubynVedder/36-strategems-in-the-mirror),
+Die kindgerechte Ausgabe von [„Die 36 Strategeme im Spiegel“](https://github.com/RubynVedder/36-stratagems-in-the-mirror),
 für Kinder ab etwa zwölf Jahren, auf Deutsch und Englisch.
 
-*The child-friendly edition of [“The 36 Stratagems in the Mirror”](https://github.com/RubynVedder/36-strategems-in-the-mirror)
+*The child-friendly edition of [“The 36 Stratagems in the Mirror”](https://github.com/RubynVedder/36-stratagems-in-the-mirror)
 for readers aged about twelve, in German and English.*
 
 ## Ausgaben · Editions
