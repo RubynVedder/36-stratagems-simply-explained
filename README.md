@@ -1,4 +1,6 @@
-# Die 36 Strategeme – einfach erklärt · The 36 Stratagems – Simply Explained
+# 36 Strategeme einfach erklärt – mit Lernbeispielen für Kids ab 12 Jahren
+
+### The 36 Stratagems Simply Explained – with learning examples for kids aged 12 and up
 
 **Autor / Author:** Rubyn Vedder
 
