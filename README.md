@@ -10,6 +10,10 @@ für Kinder ab etwa zwölf Jahren, auf Deutsch und Englisch.
 *The child-friendly edition of [“The 36 Stratagems in the Mirror”](https://github.com/RubynVedder/36-stratagems-in-the-mirror)
 for readers aged about twelve, in German and English.*
 
+## Video
+
+▶️ Video zur Erwachsenen-Ausgabe / video on the adult edition: https://youtu.be/dxbv2mlqMKk
+
 ## Ausgaben · Editions
 
 | Sprache · Language | Datei · File | Seiten · Pages |
