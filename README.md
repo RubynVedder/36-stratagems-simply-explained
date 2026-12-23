@@ -12,13 +12,13 @@ for readers aged about twelve, in German and English.*
 
 ## Interaktiv im Browser · Interactive version
 
-**➡️ [Jetzt öffnen: Die 36 Strategeme interaktiv](https://rubynvedder.github.io/36-stratagems-simply-explained/)** (Deutsch)
+**➡️ [Jetzt öffnen: Die 36 Strategeme interaktiv](https://rubynvedder.github.io/36-strategeme-einfach-erklaert/)** (Deutsch)
 
 - 36 Karten mit animierten Trickbildern: erst „So geht der Trick“, dann „So konterst du“
 - Quiz mit 10 Fragen pro Runde, 70 Fragen insgesamt, mit Ergebnis und Bestwert
 - Sechs Detektiv-Fragen für einen eigenen Fall, Trick-Kette, Lexikon und eine Urkunde zum Drucken
 - Ohne Anmeldung. Spielstand und Eingaben bleiben im eigenen Browser.
-- Auch offline: [index.html](index.html) herunterladen und doppelklicken.
+- Auch offline: [index.html](https://github.com/RubynVedder/36-strategeme-einfach-erklaert/blob/main/index.html) herunterladen und doppelklicken.
 
 **➡️ [Open now: The 36 Stratagems, interactive](https://rubynvedder.github.io/36-stratagems-simply-explained/en/)** (English)
 
