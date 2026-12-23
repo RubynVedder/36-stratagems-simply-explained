@@ -10,6 +10,18 @@ für Kinder ab etwa zwölf Jahren, auf Deutsch und Englisch.
 *The child-friendly edition of [“The 36 Stratagems in the Mirror”](https://github.com/RubynVedder/36-stratagems-in-the-mirror)
 for readers aged about twelve, in German and English.*
 
+## Interaktiv im Browser · Interactive version
+
+**➡️ [Jetzt öffnen: Die 36 Strategeme interaktiv](https://rubynvedder.github.io/36-stratagems-simply-explained/)** (Deutsch)
+
+- 36 Karten mit animierten Trickbildern: erst „So geht der Trick“, dann „So konterst du“
+- Quiz mit 10 Fragen pro Runde, 70 Fragen insgesamt, mit Ergebnis und Bestwert
+- Sechs Detektiv-Fragen für einen eigenen Fall, Trick-Kette, Lexikon und eine Urkunde zum Drucken
+- Ohne Anmeldung. Spielstand und Eingaben bleiben im eigenen Browser.
+- Auch offline: [index.html](index.html) herunterladen und doppelklicken.
+
+*An interactive German-language version with 36 animated cards, a quiz and a printable certificate. No sign-up; progress stays in your own browser.*
+
 ## Video
 
 ▶️ Video zur Erwachsenen-Ausgabe / video on the adult edition: https://youtu.be/dxbv2mlqMKk
@@ -62,6 +74,8 @@ for classroom discussion.*
 ---
 
 Alle Rechte vorbehalten. · All rights reserved.
+
+Eingebettete Schriften der interaktiven Seite · Fonts embedded in the interactive page: Dela Gothic One, Nunito (SIL Open Font License 1.1).
 
 ---
 
