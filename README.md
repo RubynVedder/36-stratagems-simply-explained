@@ -20,7 +20,13 @@ for readers aged about twelve, in German and English.*
 - Ohne Anmeldung. Spielstand und Eingaben bleiben im eigenen Browser.
 - Auch offline: [index.html](index.html) herunterladen und doppelklicken.
 
-*An interactive German-language version with 36 animated cards, a quiz and a printable certificate. No sign-up; progress stays in your own browser.*
+**➡️ [Open now: The 36 Stratagems, interactive](https://rubynvedder.github.io/36-stratagems-simply-explained/en/)** (English)
+
+- 36 cards with animated scenes: first “How the trick works”, then “How to counter it”
+- Quiz with 10 questions per round, 70 questions in total, with result and best score
+- Six detective questions for your own case, a trick chain, a glossary and a printable certificate
+- No sign-up. Progress and entries stay in your own browser.
+- Also works offline: download [en/index.html](en/index.html) and double-click it.
 
 ## Video
 
