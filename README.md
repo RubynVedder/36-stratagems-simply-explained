@@ -30,7 +30,7 @@ for readers aged about twelve, in German and English.*
 
 ## Video
 
-▶️ Video zur Erwachsenen-Ausgabe / video on the adult edition: https://youtu.be/dxbv2mlqMKk
+▶️ Video zur Erwachsenen-Ausgabe / video on the adult edition: https://youtu.be/vVePei6dVZM
 
 ## Ausgaben · Editions
 
